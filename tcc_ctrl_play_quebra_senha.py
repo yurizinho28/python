@@ -8,12 +8,13 @@ def tempo_e_cia():
     digitos += string.punctuation
     tamanho = 4
     inicio = time.time()
-    quebra_senha(digitos, tamanho)
+    total_senhas = quebra_senha(digitos, tamanho)
     fim = time.time()
 
-    return 'em ' + str(fim - inicio) + ' segundos'
+    return f'\nótimo, consegui fazer {total_senhas} senhas diferentes em {fim-inicio:.2f} segundos!'
 
 def quebra_senha(digitos, tamanho):
     c = combinations_with_replacement(digitos, tamanho)
+    return len(list(c))
 
-    return 'fui capaz de gerar ' + str(len(list(c))) + 'senhas'
+print(tempo_e_cia())
