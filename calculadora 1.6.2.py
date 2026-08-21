@@ -25,21 +25,21 @@ def equacao_2_grau():
   a = float(input('Insira o valor de A: '))
   b = float(input('Insira o valor de B: '))
   c = float(input('Insira o valor de C: '))
-  print(f'Equação: {a}x² + {b}x + {c} = 0')
+  print(f'\nEquação: {a}x² + {b}x + {c} = 0')
 
   print(f'A = {a}\nB = {b}\nC = {c}\n') 
 
   #delta
   Del=(b**2)-(4*a)*c
-  print(f'Δ = {Del}\n')
+  print(f'\nΔ = {Del}\n')
 
   if Del < 0:
-    print('A equação não possui raíze real.')
+    print('\nA equação não possui raíze real.')
   else:
     x1 = (-b + math.sqrt(Del)) / (2*a)
     x2 = (-b - math.sqrt(Del)) / (2*a)
     print(f'-{b} ± √{Del}\n────────────\n 2 x {a}\n')
-    print(f'X1 = {x1}\nX2 = {x2}')
+    print(f'X1 = {x1}\n\nX2 = {x2}')
 
 def fatorial():
     n = int(input('Insira o número que deseja calcular o fatorial: '))
@@ -103,7 +103,7 @@ while v:
   else:
     print('Operação inválida. Você pode inserir os números:\n \n 1 (Para realizar o calculo de adição) \n 2 (Para realizar o calculo de subtração) \n 3 (Para realizar o calculo de divisão) \n 4 (Para realizar o calculo de multiplicação) \n 5 (Para realizar o calculo de perímetro) \n 6 (Para realizar o calculo de área) \n 7 (Para realizar o calculo de equação de 2° grau) \n 8 (Para realizar o calculo de fatorial)') #\n 9 (Para realizar o calculo de notação cientifica)\n')
 
-  end=int(input('Deseja continuar? \n 1=Sim \t 2=Não\n'))
+  end=int(input('\nDeseja continuar? \n 1=Sim \t 2=Não\n'))
   if end == 2:
       print('Obrigado por usar.')
       break
